@@ -12,7 +12,7 @@
 
 <br/>
 
-### ⚡ About Me
+<img align="right" width="220" src="./assets/my-anime.gif" alt="anime gif" />
 
 - 💻 **Backend & AI**：专注企业级 **Java / Spring** 后端架构，热衷折腾 **AI Agent** 工作流（Function Calling、ReAct、RAG、MCP）。
 - 🎮 **Indie Dev**：业余独立游戏与开源工具开发者，喜欢把脑洞变成可运行的 Demo。
