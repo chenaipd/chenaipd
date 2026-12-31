@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none">
+  <defs>
+    <linearGradient id="divGradL" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#06b6d4" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="80%" stop-color="#ec4899" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .glide { animation: glide 4.5s ease-in-out infinite; }
+    @keyframes glide {
+      0%, 100% { transform: translateX(120px); opacity: 0.25; }
+      50% { transform: translateX(780px); opacity: 1; }
+    }
+  </style>
+  <rect x="0" y="11" width="900" height="2" fill="url(#divGradL)"/>
+  <polygon points="450,4 458,12 450,20 442,12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8"/>
+  <circle class="glide" cx="0" cy="12" r="3" fill="#06b6d4"/>
+</svg>

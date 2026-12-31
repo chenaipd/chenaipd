@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" fill="none">
+  <defs>
+    <linearGradient id="fBgL" x1="0" y1="0" x2="900" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#f5f0ff"/>
+    </linearGradient>
+    <linearGradient id="w1L" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="w2L" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#ec4899" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="fClipL"><rect width="900" height="110" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Menlo, monospace; }
+    .waveA { animation: driftA 6s ease-in-out infinite; }
+    .waveB { animation: driftB 8s ease-in-out infinite; }
+    @keyframes driftA { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-35px); } }
+    @keyframes driftB { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(35px); } }
+  </style>
+  <g clip-path="url(#fClipL)">
+    <rect width="900" height="110" fill="url(#fBgL)"/>
+    <path class="waveA" d="M -60 72 Q 90 36 240 72 T 540 72 T 840 72 T 1020 72" stroke="url(#w1L)" stroke-width="2" fill="none"/>
+    <path class="waveB" d="M -60 80 Q 110 108 280 76 T 620 76 T 960 76" stroke="url(#w2L)" stroke-width="1.8" fill="none"/>
+    <text class="mono" x="450" y="42" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="2">
+      // END OF TRANSMISSION · TECH OTAKUS SAVE THE WORLD //
+    </text>
+    <text class="mono" x="450" y="64" text-anchor="middle" font-size="11" font-weight="600" fill="#4f46e5" letter-spacing="1">
+      CHENAIPD · IBUKI — JAVA · AI AGENT · INDIE ROGUELIKE · AI AUDIO
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="108.5" rx="13.5" stroke="#c7d2fe" stroke-width="1.5"/>
+</svg>
