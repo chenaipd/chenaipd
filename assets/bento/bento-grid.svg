@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" fill="none">
+  <defs>
+    <linearGradient id="cGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14141c"/>
+      <stop offset="100%" stop-color="#0d0d13"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'PingFang SC', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, monospace; }
+    .pulseNode { animation: pn 2.6s ease-in-out infinite; }
+    .eqB { transform-box: fill-box; transform-origin: bottom; animation: eq 1.5s ease-in-out infinite; }
+    @keyframes pn { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+  </style>
+
+  <!-- CARD 1: Backend Architecture (Top Left, 520x155) -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="518.5" height="153.5" rx="14" fill="url(#cGrad)" stroke="#272734" stroke-width="1.5"/>
+    <text class="mono" x="24" y="30" font-size="11" font-weight="600" fill="#818cf8" letter-spacing="1.2">01 // BACKEND ARCHITECTURE</text>
+    <text class="sans" x="24" y="60" font-size="19" font-weight="700" fill="#f4f4f5">Enterprise Java &amp; Distributed Systems</text>
+    <text class="sans" x="24" y="86" font-size="13" fill="#a1a1aa">专注高可用后端架构与模块化工程，Spring Boot 4 / JDK 21 生态实践。</text>
+    <g transform="translate(24, 108)" class="mono" font-size="11">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="33" y="16" text-anchor="middle" fill="#e4e4e7">JDK 21</text>
+      <rect x="74" y="0" width="102" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="125" y="16" text-anchor="middle" fill="#e4e4e7">Spring Boot</text>
+      <rect x="184" y="0" width="84" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="226" y="16" text-anchor="middle" fill="#e4e4e7">Postgres</text>
+      <rect x="276" y="0" width="60" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="306" y="16" text-anchor="middle" fill="#e4e4e7">Redis</text>
+      <rect x="344" y="0" width="60" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="374" y="16" text-anchor="middle" fill="#e4e4e7">Kafka</text>
+      <rect x="412" y="0" width="64" height="24" rx="6" fill="#1b1b26" stroke="#313142"/><text x="444" y="16" text-anchor="middle" fill="#e4e4e7">Docker</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: AI Agent Lab (Top Right, 366x155) -->
+  <g transform="translate(534, 0)">
+    <rect x="0.75" y="0.75" width="364.5" height="153.5" rx="14" fill="url(#cGrad)" stroke="#272734" stroke-width="1.5"/>
+    <text class="mono" x="24" y="30" font-size="11" font-weight="600" fill="#22d3ee" letter-spacing="1.2">02 // AI AGENT WORKFLOWS</text>
+    <text class="sans" x="24" y="60" font-size="19" font-weight="700" fill="#f4f4f5">LLM Orchestration</text>
+    <text class="sans" x="24" y="86" font-size="13" fill="#a1a1aa">Function Calling · ReAct · RAG · MCP</text>
+    <!-- Mini Node Graph Illustration -->
+    <g transform="translate(24, 108)">
+      <line x1="20" y1="14" x2="110" y2="14" stroke="#3f3f52" stroke-width="1.5"/>
+      <line x1="110" y1="14" x2="205" y2="14" stroke="#3f3f52" stroke-width="1.5"/>
+      <line x1="205" y1="14" x2="298" y2="14" stroke="#3f3f52" stroke-width="1.5"/>
+      <circle class="pulseNode" cx="20" cy="14" r="6" fill="#22d3ee"/>
+      <circle class="pulseNode" cx="110" cy="14" r="6" fill="#6366f1" style="animation-delay:0.5s"/>
+      <circle class="pulseNode" cx="205" cy="14" r="6" fill="#c084fc" style="animation-delay:1s"/>
+      <circle class="pulseNode" cx="298" cy="14" r="6" fill="#10b981" style="animation-delay:1.5s"/>
+      <text class="mono" x="20" y="34" text-anchor="middle" font-size="9.5" fill="#71717a">PLAN</text>
+      <text class="mono" x="110" y="34" text-anchor="middle" font-size="9.5" fill="#71717a">RAG</text>
+      <text class="mono" x="205" y="34" text-anchor="middle" font-size="9.5" fill="#71717a">MCP</text>
+      <text class="mono" x="298" y="34" text-anchor="middle" font-size="9.5" fill="#71717a">ACT</text>
+    </g>
+  </g>
+
+  <!-- CARD 3: Indie Game Dev (Bottom Left, 290x158) -->
+  <g transform="translate(0, 170)">
+    <rect x="0.75" y="0.75" width="288.5" height="157.5" rx="14" fill="url(#cGrad)" stroke="#272734" stroke-width="1.5"/>
+    <text class="mono" x="22" y="30" font-size="11" font-weight="600" fill="#f472b6" letter-spacing="1.2">03 // INDIE GAME</text>
+    <text class="sans" x="22" y="60" font-size="18" font-weight="700" fill="#f4f4f5">2D Roguelike Dev</text>
+    <text class="sans" x="22" y="86" font-size="12.5" fill="#a1a1aa">Unity / C# 独立开发，探索</text>
+    <text class="sans" x="22" y="105" font-size="12.5" fill="#a1a1aa">程序化地牢与爽快动作战斗。</text>
+    <text class="mono" x="22" y="138" font-size="11" fill="#f472b6">▸ AbyssTrial Playable Demo</text>
+  </g>
+
+  <!-- CARD 4: AI Audio Lab (Bottom Center, 290x158) -->
+  <g transform="translate(305, 170)">
+    <rect x="0.75" y="0.75" width="288.5" height="157.5" rx="14" fill="url(#cGrad)" stroke="#272734" stroke-width="1.5"/>
+    <text class="mono" x="22" y="30" font-size="11" font-weight="600" fill="#c084fc" letter-spacing="1.2">04 // AI AUDIO LAB</text>
+    <text class="sans" x="22" y="60" font-size="18" font-weight="700" fill="#f4f4f5">Voice &amp; Separation</text>
+    <text class="sans" x="22" y="86" font-size="12.5" fill="#a1a1aa">RVC · RoFormer · GPT-SoVITS</text>
+    <!-- Mini Animated Equalizer -->
+    <g transform="translate(22, 108)">
+      <rect class="eqB" x="0" y="10" width="5" height="24" rx="2" fill="url(#accentBar)" style="animation-delay:0s"/>
+      <rect class="eqB" x="10" y="2" width="5" height="32" rx="2" fill="url(#accentBar)" style="animation-delay:0.2s"/>
+      <rect class="eqB" x="20" y="14" width="5" height="20" rx="2" fill="url(#accentBar)" style="animation-delay:0.4s"/>
+      <rect class="eqB" x="30" y="4" width="5" height="30" rx="2" fill="url(#accentBar)" style="animation-delay:0.1s"/>
+      <rect class="eqB" x="40" y="12" width="5" height="22" rx="2" fill="url(#accentBar)" style="animation-delay:0.35s"/>
+      <rect class="eqB" x="50" y="6" width="5" height="28" rx="2" fill="url(#accentBar)" style="animation-delay:0.25s"/>
+      <rect class="eqB" x="60" y="16" width="5" height="18" rx="2" fill="url(#accentBar)" style="animation-delay:0.5s"/>
+      <text class="mono" x="80" y="26" font-size="11" fill="#71717a">48kHz · AI SINGING</text>
+    </g>
+  </g>
+
+  <!-- CARD 5: Philosophy (Bottom Right, 290x158) -->
+  <g transform="translate(610, 170)">
+    <rect x="0.75" y="0.75" width="289.25" height="157.5" rx="14" fill="url(#cGrad)" stroke="#272734" stroke-width="1.5"/>
+    <text class="mono" x="22" y="30" font-size="11" font-weight="600" fill="#10b981" letter-spacing="1.2">05 // ETHOS</text>
+    <text class="sans" x="22" y="64" font-size="16" font-weight="700" fill="#f4f4f5">用代码构建世界，</text>
+    <text class="sans" x="22" y="88" font-size="16" font-weight="700" fill="#a5b4fc">用二次元治愈灵魂。</text>
+    <text class="mono" x="22" y="136" font-size="10.5" fill="#71717a">TECH OTAKUS SAVE THE WORLD</text>
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" fill="none">
+  <defs>
+    <linearGradient id="abBg" x1="0" y1="0" x2="440" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0818"/>
+      <stop offset="55%" stop-color="#170c2e"/>
+      <stop offset="100%" stop-color="#220922"/>
+    </linearGradient>
+    <radialGradient id="portalGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff007c" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#9d4edd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0b0818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bladeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#9d4edd"/>
+    </linearGradient>
+    <filter id="abGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Menlo, monospace; }
+    .rot { transform-box: fill-box; transform-origin: center; animation: rot 18s linear infinite; }
+    .float { animation: float 3s ease-in-out infinite; }
+    .ember { animation: ember 2.6s ease-in-out infinite; }
+    @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes ember { 0%, 100% { opacity: 0.2; transform: translateY(4px); } 50% { opacity: 0.95; transform: translateY(-6px); } }
+  </style>
+
+  <rect x="1" y="1" width="438" height="208" rx="14" fill="url(#abBg)" stroke="#ff007c" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- Dungeon floor tiles -->
+  <g stroke="#9d4edd" stroke-opacity="0.16" stroke-width="1">
+    <path d="M 0 155 L 440 155 M 0 175 L 440 175 M 0 195 L 440 195"/>
+    <path d="M 70 155 L 20 210 M 150 155 L 120 210 M 220 155 L 220 210 M 290 155 L 320 210 M 370 155 L 420 210"/>
+  </g>
+
+  <!-- Arcane Portal Right -->
+  <g transform="translate(338, 102)">
+    <circle cx="0" cy="0" r="76" fill="url(#portalGlow)"/>
+    <circle class="rot" cx="0" cy="0" r="54" stroke="#ff007c" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="8 6 2 6"/>
+    <circle cx="0" cy="0" r="40" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <!-- Floating Cyber Sword -->
+    <g class="float" filter="url(#abGlow)">
+      <path d="M 0 -36 L 6 -18 L 4 14 L -4 14 L -6 -18 Z" fill="url(#bladeGrad)"/>
+      <rect x="-14" y="14" width="28" height="5" rx="2" fill="#f5c542"/>
+      <rect x="-3" y="19" width="6" height="14" rx="2" fill="#c0caf5"/>
+      <circle cx="0" cy="35" r="4" fill="#ff007c"/>
+    </g>
+  </g>
+
+  <!-- Floating Embers -->
+  <circle class="ember" cx="270" cy="60" r="2.2" fill="#00f0ff"/>
+  <circle class="ember" cx="395" cy="52" r="2.5" fill="#ff007c" style="animation-delay:0.8s"/>
+  <circle class="ember" cx="290" cy="146" r="2" fill="#f5c542" style="animation-delay:1.4s"/>
+  <circle class="ember" cx="404" cy="138" r="2.2" fill="#00f0ff" style="animation-delay:0.4s"/>
+
+  <!-- Left Info -->
+  <g transform="translate(26, 32)" class="mono">
+    <rect x="0" y="0" width="144" height="22" rx="5" fill="#ff007c" fill-opacity="0.18" stroke="#ff007c" stroke-opacity="0.6"/>
+    <text x="72" y="15" text-anchor="middle" font-size="10" font-weight="700" fill="#ff79c6">INDIE 2D ROGUELIKE</text>
+
+    <text x="0" y="60" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="1.2">ABYSS TRIAL</text>
+    <text x="0" y="84" font-size="12" fill="#c0caf5">随机深渊地牢 · 爽快动作战斗 Demo</text>
+
+    <g transform="translate(0, 108)" font-size="10.5" font-weight="600">
+      <rect x="0" y="0" width="64" height="22" rx="5" fill="#161b2e" stroke="#00f0ff" stroke-opacity="0.45"/>
+      <text x="32" y="14.5" text-anchor="middle" fill="#00f0ff">UNITY</text>
+      <rect x="72" y="0" width="52" height="22" rx="5" fill="#161b2e" stroke="#9d4edd" stroke-opacity="0.5"/>
+      <text x="98" y="14.5" text-anchor="middle" fill="#c77dff">C#</text>
+      <rect x="132" y="0" width="84" height="22" rx="5" fill="#161b2e" stroke="#f5c542" stroke-opacity="0.5"/>
+      <text x="174" y="14.5" text-anchor="middle" fill="#f5c542">PLAYABLE</text>
+    </g>
+
+    <text x="0" y="156" font-size="10.5" fill="#7aa2f7">▸ RELEASES AVAILABLE ON GITHUB</text>
+  </g>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f1c"/>
+      <stop offset="100%" stop-color="#111526"/>
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff007c"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 16s linear infinite; }
+    .spin-rev { transform-box: fill-box; transform-origin: center; animation: spinRev 22s linear infinite; }
+    .beam { animation: beam 2.8s ease-in-out infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes beam { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Window Shell -->
+  <rect x="1" y="1" width="898" height="318" rx="14" fill="url(#termBg)" stroke="#7aa2f7" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <path d="M 1 15 Q 1 1 15 1 L 885 1 Q 899 1 899 15 L 899 36 L 1 36 Z" fill="#161b2e"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#7aa2f7" stroke-opacity="0.2"/>
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f"/>
+  <text class="mono" x="450" y="22.5" text-anchor="middle" font-size="12" fill="#8892b0">ibuki@cyberdeck: ~ — zsh (neofetch --profile)</text>
+
+  <!-- Left Cyber Emblem Panel -->
+  <g transform="translate(36, 56)">
+    <rect x="0" y="0" width="224" height="236" rx="12" fill="#080b14" stroke="#00f0ff" stroke-opacity="0.22"/>
+    <!-- Rotating Magic / Cyber Rings -->
+    <g transform="translate(112, 102)">
+      <circle class="spin" cx="0" cy="0" r="68" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="10 6 3 6"/>
+      <circle class="spin-rev" cx="0" cy="0" r="56" stroke="#ff007c" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="16 8"/>
+      <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#12182b" stroke="url(#visorGrad)" stroke-width="2" filter="url(#neonGlow)"/>
+      <!-- Cyber Cat-Ear / Mecha Silhouette -->
+      <path d="M -26 -14 L -18 -34 L -6 -18 L 6 -18 L 18 -34 L 26 -14 L 28 14 L 0 28 L -28 14 Z" fill="#1b223c" stroke="#7aa2f7" stroke-width="1.5"/>
+      <!-- Glowing Cyber Visor -->
+      <path class="beam" d="M -20 -4 L 20 -4 L 16 7 L -16 7 Z" fill="url(#visorGrad)" filter="url(#neonGlow)"/>
+      <line x1="-12" y1="1.5" x2="12" y2="1.5" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.85"/>
+      <!-- Tech smile / mouth line -->
+      <path d="M -7 16 L 0 20 L 7 16" stroke="#00f0ff" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <text class="mono" x="112" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#00f0ff">ID :: IBUKI-01</text>
+    <text class="mono" x="112" y="216" text-anchor="middle" font-size="10.5" fill="#9d4edd">CYBERPUNK × ANIME SOUL</text>
+  </g>
+
+  <!-- Right Neofetch Terminal Readout -->
+  <g transform="translate(288, 66)" class="mono" font-size="13">
+    <text x="0" y="12" fill="#00f0ff" font-weight="700">ibuki<tspan fill="#565f89">@</tspan><tspan fill="#ff007c">cyberdeck</tspan> <tspan fill="#7aa2f7">~ $</tspan> <tspan fill="#c0caf5">neofetch --dev-specs</tspan></text>
+    <line x1="0" y1="24" x2="572" y2="24" stroke="#7aa2f7" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+
+    <g transform="translate(0, 48)">
+      <text x="0" y="0" fill="#7aa2f7" font-weight="700">Architecture</text>
+      <text x="116" y="0" fill="#565f89">:</text>
+      <text x="132" y="0" fill="#e2e8f0">Enterprise <tspan fill="#00f0ff">Java 21 / Spring Boot 4</tspan> · Distributed Backend</text>
+
+      <text x="0" y="26" fill="#7aa2f7" font-weight="700">AI Agents</text>
+      <text x="116" y="26" fill="#565f89">:</text>
+      <text x="132" y="26" fill="#e2e8f0"><tspan fill="#c77dff">Function Calling</tspan> · ReAct · RAG · <tspan fill="#00f0ff">MCP Workflows</tspan></text>
+
+      <text x="0" y="52" fill="#7aa2f7" font-weight="700">Indie Game</text>
+      <text x="116" y="52" fill="#565f89">:</text>
+      <text x="132" y="52" fill="#e2e8f0"><tspan fill="#ff79c6">2D Roguelike</tspan> Creator (Unity / C#) · Brainstorm → Demo</text>
+
+      <text x="0" y="78" fill="#7aa2f7" font-weight="700">Audio Lab</text>
+      <text x="116" y="78" fill="#565f89">:</text>
+      <text x="132" y="78" fill="#e2e8f0"><tspan fill="#4ade80">GPT-SoVITS</tspan> · RVC · RoFormer Vocal Separation</text>
+
+      <text x="0" y="104" fill="#7aa2f7" font-weight="700">Active Ops</text>
+      <text x="116" y="104" fill="#565f89">:</text>
+      <text x="132" y="104" fill="#e2e8f0">🤖 <tspan fill="#00f0ff">anno-soft</tspan> (AI Bot)  ·  ⚔️ <tspan fill="#ff79c6">AbyssTrial</tspan> (Roguelike)</text>
+
+      <text x="0" y="130" fill="#7aa2f7" font-weight="700">Motto</text>
+      <text x="116" y="130" fill="#565f89">:</text>
+      <text x="132" y="130" fill="#f5c542">用代码构建世界，用二次元治愈灵魂。</text>
+    </g>
+
+    <!-- Color Palette Swatches -->
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="26" height="14" rx="3" fill="#1a1b26"/>
+      <rect x="32" y="0" width="26" height="14" rx="3" fill="#ff007c"/>
+      <rect x="64" y="0" width="26" height="14" rx="3" fill="#4ade80"/>
+      <rect x="96" y="0" width="26" height="14" rx="3" fill="#f5c542"/>
+      <rect x="128" y="0" width="26" height="14" rx="3" fill="#7aa2f7"/>
+      <rect x="160" y="0" width="26" height="14" rx="3" fill="#9d4edd"/>
+      <rect x="192" y="0" width="26" height="14" rx="3" fill="#00f0ff"/>
+      <rect x="224" y="0" width="26" height="14" rx="3" fill="#e2e8f0"/>
+
+      <text x="274" y="11" font-size="12" fill="#565f89">ready for next prompt</text>
+      <rect class="blink" x="434" y="0" width="9" height="14" rx="1" fill="#00f0ff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a13"/>
+      <stop offset="50%" stop-color="#0d1224"/>
+      <stop offset="100%" stop-color="#130b24"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f0ff"/>
+      <stop offset="55%" stop-color="#9d4edd"/>
+      <stop offset="85%" stop-color="#ff007c"/>
+      <stop offset="100%" stop-color="#ff007c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="55%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff007c"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 70) rotate(25) scale(260 140)">
+      <stop stop-color="#00f0ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 200) rotate(-15) scale(280 150)">
+      <stop stop-color="#ff007c" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff007c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7aa2f7" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="900" height="260" rx="16"/>
+    </clipPath>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; }
+    .scanline { animation: scan 5.5s linear infinite; }
+    .glitch-c { animation: glitchC 3.8s infinite; }
+    .glitch-m { animation: glitchM 3.8s infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .eq { transform-box: fill-box; transform-origin: bottom; animation: eqBounce 1.4s ease-in-out infinite; }
+    .b1 { animation-delay: 0.00s; animation-duration: 1.1s; }
+    .b2 { animation-delay: 0.12s; animation-duration: 1.3s; }
+    .b3 { animation-delay: 0.25s; animation-duration: 0.95s; }
+    .b4 { animation-delay: 0.08s; animation-duration: 1.45s; }
+    .b5 { animation-delay: 0.35s; animation-duration: 1.05s; }
+    .b6 { animation-delay: 0.18s; animation-duration: 1.25s; }
+    .b7 { animation-delay: 0.42s; animation-duration: 0.9s; }
+    .b8 { animation-delay: 0.22s; animation-duration: 1.35s; }
+    .b9 { animation-delay: 0.05s; animation-duration: 1.15s; }
+    .b10 { animation-delay: 0.30s; animation-duration: 1.0s; }
+    .b11 { animation-delay: 0.15s; animation-duration: 1.4s; }
+    .b12 { animation-delay: 0.48s; animation-duration: 1.1s; }
+    .b13 { animation-delay: 0.27s; animation-duration: 0.92s; }
+    .b14 { animation-delay: 0.10s; animation-duration: 1.28s; }
+    .b15 { animation-delay: 0.38s; animation-duration: 1.08s; }
+    .b16 { animation-delay: 0.20s; animation-duration: 1.22s; }
+    @keyframes scan {
+      0% { transform: translateY(-20px); opacity: 0; }
+      10% { opacity: 0.45; }
+      90% { opacity: 0.45; }
+      100% { transform: translateY(280px); opacity: 0; }
+    }
+    @keyframes glitchC {
+      0%, 91%, 100% { transform: translate(0, 0); opacity: 0; }
+      92% { transform: translate(-3px, 1px); opacity: 0.75; }
+      94% { transform: translate(2px, -1px); opacity: 0.45; }
+      96% { transform: translate(-2px, 0); opacity: 0.6; }
+    }
+    @keyframes glitchM {
+      0%, 91%, 100% { transform: translate(0, 0); opacity: 0; }
+      93% { transform: translate(3px, -1px); opacity: 0.75; }
+      95% { transform: translate(-2px, 1px); opacity: 0.5; }
+      97% { transform: translate(2px, 0); opacity: 0.6; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes eqBounce {
+      0%, 100% { transform: scaleY(0.28); }
+      50% { transform: scaleY(1); }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="900" height="260" fill="url(#bgGrad)"/>
+    <rect width="900" height="260" fill="url(#grid)"/>
+    <rect width="900" height="260" fill="url(#glowCyan)"/>
+    <rect width="900" height="260" fill="url(#glowPink)"/>
+
+    <!-- Perspective cyber horizon lines -->
+    <g stroke="#7aa2f7" stroke-opacity="0.14" stroke-width="1">
+      <line x1="0" y1="225" x2="900" y2="225"/>
+      <line x1="0" y1="242" x2="900" y2="242"/>
+      <line x1="120" y1="225" x2="40" y2="260"/>
+      <line x1="260" y1="225" x2="210" y2="260"/>
+      <line x1="450" y1="225" x2="450" y2="260"/>
+      <line x1="640" y1="225" x2="690" y2="260"/>
+      <line x1="780" y1="225" x2="860" y2="260"/>
+    </g>
+
+    <!-- Scanning light bar -->
+    <rect class="scanline" x="0" y="0" width="900" height="2" fill="#00f0ff" opacity="0.35"/>
+
+    <!-- Top HUD bar -->
+    <g class="mono" font-size="11" letter-spacing="1.4">
+      <circle class="pulse" cx="38" cy="34" r="4" fill="#00f0ff" filter="url(#glow)"/>
+      <text x="52" y="38" fill="#00f0ff" font-weight="600">SYS.ONLINE</text>
+      <text x="148" y="38" fill="#565f89">//</text>
+      <text x="170" y="38" fill="#a9b1d6">CYBERDECK-OS v4.2</text>
+      <text x="642" y="38" fill="#a9b1d6">NODE:</text>
+      <text x="688" y="38" fill="#ff007c" font-weight="600">TOKYO-NIGHT::IBUKI</text>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 22 48 L 22 22 L 48 22" stroke="#00f0ff" stroke-width="1.8" stroke-opacity="0.7"/>
+    <path d="M 878 48 L 878 22 L 852 22" stroke="#ff007c" stroke-width="1.8" stroke-opacity="0.7"/>
+    <path d="M 22 212 L 22 238 L 48 238" stroke="#9d4edd" stroke-width="1.8" stroke-opacity="0.7"/>
+    <path d="M 878 212 L 878 238 L 852 238" stroke="#00f0ff" stroke-width="1.8" stroke-opacity="0.7"/>
+
+    <!-- Glitch Title -->
+    <g transform="translate(54, 128)">
+      <text class="mono glitch-c" x="0" y="0" font-size="46" font-weight="800" fill="#00f0ff" letter-spacing="2">CHENAIPD // IBUKI</text>
+      <text class="mono glitch-m" x="0" y="0" font-size="46" font-weight="800" fill="#ff007c" letter-spacing="2">CHENAIPD // IBUKI</text>
+      <text class="mono" x="0" y="0" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="2" filter="url(#glow)">CHENAIPD // IBUKI</text>
+    </g>
+
+    <!-- Tagline & Chips -->
+    <text class="mono" x="56" y="160" font-size="14" fill="#c0caf5" letter-spacing="1.2">
+      TECH OTAKUS SAVE THE WORLD  ·  <tspan fill="#ff79c6">用代码构建世界，用二次元治愈灵魂</tspan>
+    </text>
+
+    <!-- Role Pills -->
+    <g transform="translate(56, 180)" class="mono" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="136" height="26" rx="6" fill="#161b2e" stroke="#00f0ff" stroke-opacity="0.5"/>
+      <text x="68" y="17" text-anchor="middle" fill="#00f0ff">JAVA / SPRING 4</text>
+
+      <rect x="148" y="0" width="142" height="26" rx="6" fill="#161b2e" stroke="#9d4edd" stroke-opacity="0.6"/>
+      <text x="219" y="17" text-anchor="middle" fill="#c77dff">AI AGENT / MCP</text>
+
+      <rect x="302" y="0" width="136" height="26" rx="6" fill="#161b2e" stroke="#ff007c" stroke-opacity="0.55"/>
+      <text x="370" y="17" text-anchor="middle" fill="#ff79c6">2D ROGUELIKE</text>
+
+      <rect x="450" y="0" width="128" height="26" rx="6" fill="#161b2e" stroke="#7aa2f7" stroke-opacity="0.55"/>
+      <text x="514" y="17" text-anchor="middle" fill="#7aa2f7">RVC / ROFORMER</text>
+    </g>
+
+    <!-- Live Audio Spectrum Visualizer (Right Side) -->
+    <g transform="translate(684, 92)">
+      <rect x="-12" y="-12" width="176" height="122" rx="10" fill="#090d1a" fill-opacity="0.72" stroke="#7aa2f7" stroke-opacity="0.28"/>
+      <text class="mono" x="0" y="4" font-size="9.5" fill="#7aa2f7" letter-spacing="1">AI AUDIO // SPECTRUM</text>
+      <circle class="pulse" cx="148" cy="1" r="3" fill="#ff007c"/>
+      <g transform="translate(2, 18)">
+        <rect class="eq b1" x="0" y="42" width="6" height="44" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b2" x="9.5" y="26" width="6" height="60" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b3" x="19" y="14" width="6" height="72" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b4" x="28.5" y="34" width="6" height="52" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b5" x="38" y="8" width="6" height="78" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b6" x="47.5" y="22" width="6" height="64" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b7" x="57" y="4" width="6" height="82" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b8" x="66.5" y="28" width="6" height="58" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b9" x="76" y="12" width="6" height="74" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b10" x="85.5" y="32" width="6" height="54" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b11" x="95" y="18" width="6" height="68" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b12" x="104.5" y="6" width="6" height="80" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b13" x="114" y="26" width="6" height="60" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b14" x="123.5" y="38" width="6" height="48" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b15" x="133" y="20" width="6" height="66" rx="2" fill="url(#barGrad)"/>
+        <rect class="eq b16" x="142.5" y="44" width="6" height="42" rx="2" fill="url(#barGrad)"/>
+      </g>
+    </g>
+
+    <!-- Bottom neon accent line -->
+    <rect x="0" y="257" width="900" height="3" fill="url(#neonLine)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="15.5" stroke="#7aa2f7" stroke-opacity="0.25" stroke-width="1.5"/>
+</svg>

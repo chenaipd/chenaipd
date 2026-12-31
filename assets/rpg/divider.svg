@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none">
+  <defs>
+    <linearGradient id="rpgDiv" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5c542" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f5c542" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="75%" stop-color="#f5c542" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f5c542" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="14" x2="424" y2="14" stroke="url(#rpgDiv)" stroke-width="1.5"/>
+  <line x1="476" y1="14" x2="880" y2="14" stroke="url(#rpgDiv)" stroke-width="1.5"/>
+  <polygon points="450,3 461,14 450,25 439,14" fill="#141326" stroke="#f5c542" stroke-width="1.8"/>
+  <polygon points="450,8 456,14 450,20 444,14" fill="#a855f7"/>
+  <rect x="424" y="12" width="4" height="4" fill="#f5c542"/>
+  <rect x="472" y="12" width="4" height="4" fill="#f5c542"/>
+</svg>

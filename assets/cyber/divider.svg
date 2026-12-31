@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="80%" stop-color="#ff007c" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ff007c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dGlow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .glide { animation: glide 4.5s ease-in-out infinite; }
+    @keyframes glide {
+      0%, 100% { transform: translateX(120px); opacity: 0.2; }
+      50% { transform: translateX(780px); opacity: 1; }
+    }
+  </style>
+  <rect x="0" y="11" width="900" height="2" fill="url(#divGrad)"/>
+  <polygon points="450,4 458,12 450,20 442,12" fill="#0d1224" stroke="#00f0ff" stroke-width="1.5" filter="url(#dGlow)"/>
+  <circle class="glide" cx="0" cy="12" r="3" fill="#ffffff" filter="url(#dGlow)"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none">
+  <defs>
+    <linearGradient id="bBg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#111118"/>
+    </linearGradient>
+    <radialGradient id="bSpot" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 40) rotate(135) scale(360 220)">
+      <stop stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wCyan" x1="520" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wViol" x1="520" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="bClip"><rect width="900" height="220" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'PingFang SC', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, monospace; }
+    .dotPulse { animation: dp 2s ease-in-out infinite; }
+    .wave1 { animation: w1 5.5s ease-in-out infinite; }
+    .wave2 { animation: w2 7s ease-in-out infinite; }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes w1 { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-20px); } }
+    @keyframes w2 { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(22px); } }
+  </style>
+
+  <g clip-path="url(#bClip)">
+    <rect width="900" height="220" fill="url(#bBg)"/>
+    <rect width="900" height="220" fill="url(#dots)"/>
+    <rect width="900" height="220" fill="url(#bSpot)"/>
+
+    <!-- Subtle Audio Waveform Right -->
+    <g transform="translate(0, 12)">
+      <path class="wave1" d="M 520 110 C 570 55, 620 165, 670 110 S 770 45, 820 110 S 890 155, 930 110" stroke="url(#wCyan)" stroke-width="2" fill="none"/>
+      <path class="wave2" d="M 500 118 C 560 160, 610 70, 680 118 S 780 165, 840 112 S 900 78, 940 118" stroke="url(#wViol)" stroke-width="1.6" fill="none"/>
+      <path class="wave1" d="M 530 114 C 585 88, 635 140, 695 114 S 795 82, 855 114" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(44, 34)">
+      <rect x="0" y="0" width="272" height="26" rx="13" fill="#18181f" stroke="#272734"/>
+      <circle class="dotPulse" cx="16" cy="13" r="4" fill="#10b981"/>
+      <text class="mono" x="28" y="17" font-size="11" fill="#d4d4d8">BUILDING AI AGENTS &amp; INDIE GAMES</text>
+    </g>
+
+    <!-- Crisp Hero Typography -->
+    <g transform="translate(44, 114)">
+      <text class="sans" x="0" y="0" font-size="44" font-weight="800" fill="#fafafa" letter-spacing="-1">chenaipd</text>
+      <text class="mono" x="208" y="-2" font-size="20" font-weight="500" fill="#6366f1">/ ibuki</text>
+      <text class="sans" x="0" y="34" font-size="15.5" fill="#a1a1aa">
+        Java &amp; Spring Backend Engineer  ·  AI Agent Workflows  ·  2D Roguelike Indie Dev
+      </text>
+      <text class="mono" x="0" y="64" font-size="12" fill="#71717a">
+        Tech Otakus Save The World  —  <tspan fill="#a5b4fc">用代码构建世界，用二次元治愈灵魂</tspan>
+      </text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="15.5" stroke="#272734" stroke-width="1.5"/>
+</svg>
