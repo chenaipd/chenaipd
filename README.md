@@ -36,7 +36,7 @@
   </picture>
 </div>
 
-### ⚡ FEATURED OPS // 精选项目
+### ⚡ FEATURED OPS 
 
 <table>
   <tr>
@@ -79,7 +79,7 @@
   </picture>
 </div>
 
-### 🧬 CYBERNETIC STACK // 技术武装
+### 🧬 CYBERNETIC STACK 
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -107,7 +107,7 @@
   </picture>
 </div>
 
-### 📡 TELEMETRY // 实时数据遥测
+### 📡 TELEMETRY 
 
 <div align="center">
   <picture>
