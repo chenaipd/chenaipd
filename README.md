@@ -84,9 +84,9 @@
 <div align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,vue,python,postgres,mysql,redis,kafka,rabbitmq,docker,unity,cs,git,linux&perline=7&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,vue,python,postgres,mysql,redis,kafka,rabbitmq,docker,unity,cs,git,linux&perline=7&theme=light" />
-      <img src="https://skillicons.dev/icons?i=java,spring,vue,python,postgres,mysql,redis,kafka,rabbitmq,docker,unity,cs,git,linux&perline=7&theme=light" alt="Tech Stack" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cvue%2Cpython%2Cpostgres%2Cmysql%2Credis%2Ckafka%2Crabbitmq%2Cdocker%2Cunity%2Ccs%2Cgit%2Clinux&perline=7&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cvue%2Cpython%2Cpostgres%2Cmysql%2Credis%2Ckafka%2Crabbitmq%2Cdocker%2Cunity%2Ccs%2Cgit%2Clinux&perline=7&theme=light" />
+      <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cvue%2Cpython%2Cpostgres%2Cmysql%2Credis%2Ckafka%2Crabbitmq%2Cdocker%2Cunity%2Ccs%2Cgit%2Clinux&perline=7&theme=light" alt="Tech Stack" />
     </picture>
   </a>
 </div>
